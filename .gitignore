@@ -7,3 +7,5 @@ data/clean/
 data/passages.jsonl
 data/index/vectors.npy
 data/index/bm25/
+data/index/meta.json
+data/pdf_urls.txt
