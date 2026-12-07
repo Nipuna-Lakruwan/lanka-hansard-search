@@ -1,0 +1,4 @@
+pymupdf
+fastembed
+bm25s
+numpy

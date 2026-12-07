@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/pdf/
+data/all_chunks.json
+data/clean/
+data/passages.jsonl
+data/index/vectors.npy
+data/index/bm25/
