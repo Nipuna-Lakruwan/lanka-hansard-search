@@ -65,6 +65,9 @@ python src/search.py "fuel price increase"
 pytest -q
 ```
 
+See [EXAMPLES.md](EXAMPLES.md) for real cross-language results (an English query
+surfacing the Sinhala and Tamil record, and vice versa).
+
 ## Data
 
 Source PDFs are from [parliament.lk](https://www.parliament.lk/), compiled and mirrored
